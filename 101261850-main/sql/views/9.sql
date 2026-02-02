@@ -1,0 +1,5 @@
+
+SELECT english_title ,artist 
+FROM views
+order by brightness desc
+limit 1;
